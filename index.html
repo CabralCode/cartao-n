@@ -4,44 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Feliz Natal, Chatona</title>
-<meta name="theme-color" content="#f3d3dd">
+<meta name="theme-color" content="#0f2a1c">
 <meta property="og:title" content="Correspondência do Polo Norte">
 <meta property="og:description" content="Toque para abrir.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%232f6b4f'/%3E%3Ccircle cx='12' cy='12' r='4' fill='%23f6c9d6'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%232f6b4f'/%3E%3Ccircle cx='12' cy='12' r='4' fill='%23f2c230'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lora:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Pinyon+Script&family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
-body{background:radial-gradient(ellipse at 50% 40%,#fbe9ee 0%,#f3d3dd 70%,#ecc4d1 100%);font-family:'Lora',serif;color:#23302a;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{background:#0f2a1c;font-family:'Lora',serif;color:#23302a;overflow:hidden;-webkit-tap-highlight-color:transparent}
 .neve{position:fixed;inset:0;pointer-events:none}
-.floco{position:absolute;top:-20px;border-radius:50%;opacity:.9;animation:cair linear infinite}
+.floco{position:absolute;top:-20px;border-radius:50%;opacity:.55;animation:cair linear infinite}
 @keyframes cair{from{transform:translateY(-30px)}to{transform:translateY(110vh)}}
 .palco{position:fixed;left:50%;top:50%;width:390px;height:844px;margin:-422px 0 0 -195px;transform-origin:center center}
 .area{position:absolute;left:30px;top:40px;width:330px;height:744px;perspective:2000px}
 .cartao{position:relative;width:330px;height:744px;transform-style:preserve-3d;transform:translateY(-186px);transition:transform 1.1s cubic-bezier(.6,.05,.3,1)}
 .aberto .cartao{transform:translateY(0)}
-.miolo{position:absolute;left:0;top:372px;width:330px;height:372px;background-color:#fffafb;background-image:linear-gradient(to bottom,rgba(60,30,40,.10),rgba(60,30,40,0) 30px),repeating-linear-gradient(35deg,rgba(0,0,0,.012) 0 2px,rgba(0,0,0,0) 2px 5px);border-radius:0 0 6px 6px;box-shadow:0 1px 2px rgba(60,20,35,.12),0 18px 40px rgba(90,30,55,.22);padding:18px 22px 16px;display:flex;flex-direction:column;gap:8px}
+.papel{background-color:#fbecd2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.miolo{position:absolute;left:0;top:372px;width:330px;height:372px;border-radius:0 0 4px 4px;box-shadow:0 24px 50px rgba(0,0,0,.35);padding:18px 22px 16px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.miolo:before{content:"";position:absolute;left:0;right:0;top:0;height:28px;background:linear-gradient(to bottom,rgba(60,40,20,.12),rgba(60,40,20,0));pointer-events:none}
 .capa{position:absolute;left:0;top:372px;width:330px;height:372px;transform-origin:center top;transform-style:preserve-3d;transform:translateZ(1px) rotateX(0deg);transition:transform 1.3s cubic-bezier(.6,.05,.3,1)}
 .aberto .capa{transform:translateZ(1px) rotateX(180deg)}
 .frente,.verso{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.frente{margin:0;padding:0;border:none;cursor:pointer;border-radius:0 0 6px 6px;background-color:#2f6b4f;background-image:radial-gradient(ellipse at 30% 20%,rgba(255,255,255,.10),rgba(255,255,255,0) 60%),repeating-linear-gradient(35deg,rgba(0,0,0,.03) 0 2px,rgba(0,0,0,0) 2px 5px);box-shadow:0 1px 2px rgba(20,40,30,.25),0 22px 44px rgba(60,30,45,.28);font:inherit;color:inherit}
-.moldura{position:absolute;inset:14px;border:1.5px solid #f6c9d6;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
-.verso{transform:rotateX(180deg);border-radius:6px 6px 0 0;background-color:#fbe6ec;background-image:linear-gradient(to top,rgba(60,30,40,.12),rgba(60,30,40,0) 30px),repeating-linear-gradient(35deg,rgba(0,0,0,.012) 0 2px,rgba(0,0,0,0) 2px 5px);box-shadow:0 18px 40px rgba(90,30,55,.18);padding:28px;display:flex;flex-direction:column;justify-content:space-between}
-.mono{font-family:'IBM Plex Mono',monospace}
-.selo{transform:rotate(-10deg);border:3px double #c95f80;border-radius:4px;color:#c95f80;padding:6px 10px;text-align:center;font-weight:600;font-size:10px;letter-spacing:1.5px;line-height:1.3;background:rgba(255,250,251,.6);opacity:0}
+.frente{margin:0;padding:16px 18px 12px;border:none;cursor:pointer;border-radius:0 0 4px 4px;box-shadow:0 24px 50px rgba(0,0,0,.4);font:inherit;color:inherit;display:flex;flex-direction:column;align-items:center;text-align:left}
+.titulo{position:relative;width:100%;height:132px}
+.feliz{position:absolute;left:0;right:0;top:0;text-align:center;font-family:'Anton',sans-serif;font-size:104px;line-height:1;letter-spacing:1px;color:#2f6b4f}
+.natal{position:absolute;left:0;right:0;top:58px;text-align:center;font-family:'Pinyon Script',cursive;font-size:86px;line-height:1;color:#d9728f;text-shadow:-3px 0 0 #fbecd2,3px 0 0 #fbecd2,0 3px 0 #fbecd2,0 -3px 0 #fbecd2}
+.ilus{margin-top:6px}
+.rodape-capa{margin-top:auto;width:100%;display:flex;justify-content:space-between;font-family:'Inter',sans-serif;font-size:9px;line-height:1.3;color:#2f6b4f}
+.verso{transform:rotateX(180deg);border-radius:4px 4px 0 0;background-color:#fbecd2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),repeating-linear-gradient(90deg,#f1c4d0 0 26px,#fbecd2 26px 52px);box-shadow:0 24px 50px rgba(0,0,0,.3);overflow:hidden}
+.verso:after{content:"";position:absolute;left:0;right:0;bottom:0;height:28px;background:linear-gradient(to top,rgba(60,40,20,.14),rgba(60,40,20,0))}
+.caixa{position:absolute;left:34px;right:34px;top:104px;bottom:58px;border:3px solid #e7b3c1;border-radius:18px;padding:18px 18px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.sticker{position:absolute;filter:drop-shadow(0 3px 3px rgba(0,0,0,.22))}
+.bolivia{right:18px;bottom:20px;transform:rotate(-6deg);background:#fff;border-radius:10px;padding:8px 12px 9px;box-shadow:0 0 0 1px #eee inset}
+.selo{transform:rotate(-10deg);border:3px double #c8372d;border-radius:4px;color:#c8372d;padding:6px 10px;text-align:center;font-family:'Inter',sans-serif;font-weight:600;font-size:10px;letter-spacing:1.5px;line-height:1.3;background:rgba(251,236,210,.6);opacity:0}
 .aberto .selo{animation:carimbo .45s ease-out 1.2s both}
 @keyframes carimbo{0%{opacity:0;transform:rotate(-10deg) scale(2.2)}70%{opacity:1;transform:rotate(-10deg) scale(.94)}100%{opacity:1;transform:rotate(-10deg) scale(1)}}
 .rodape{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center}
-.dica{font-size:12px;letter-spacing:2px;color:#7a4a5c;animation:respirar 2s ease-in-out infinite}
+.dica{font-family:'Inter',sans-serif;font-size:11px;letter-spacing:3px;color:#f1c4d0;animation:respirar 2s ease-in-out infinite}
 @keyframes respirar{50%{transform:translateY(-3px)}}
-.fechar{display:none;min-height:44px;padding:0 22px;border:1.5px solid #2f6b4f;border-radius:22px;background:#fffafb;color:#2f6b4f;font-size:12px;letter-spacing:2px;cursor:pointer}
+.fechar{display:none;min-height:44px;padding:0 22px;border:1.5px solid #f1c4d0;border-radius:22px;background:transparent;color:#fbecd2;font-family:'Inter',sans-serif;font-size:11px;letter-spacing:3px;cursor:pointer}
 .aberto .dica{display:none}.aberto .fechar{display:block}
+.som{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;width:44px;height:44px;border-radius:22px;border:1.5px solid #f1c4d0;background:rgba(15,42,28,.7);color:#fbecd2;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:5;padding:0}
+.som.visivel{display:flex}.som .off{display:none}.som.mudo .on{display:none}.som.mudo .off{display:block}
 p{margin:0}
-.som{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;width:44px;height:44px;border-radius:22px;border:1.5px solid #2f6b4f;background:rgba(255,250,251,.85);color:#2f6b4f;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:5;padding:0}
-.som.visivel{display:flex}
-.som .off{display:none}.som.mudo .on{display:none}.som.mudo .off{display:block}
 @media (prefers-reduced-motion: reduce){.floco,.dica{animation:none}.cartao,.capa{transition:none}.aberto .selo{animation:none;opacity:1}}
 </style>
 </head>
@@ -56,59 +64,99 @@ p{margin:0}
 <div class="area">
 <div class="cartao">
 
-<div class="miolo">
-<div style="display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center">
-<div class="mono" style="font-size:9px;letter-spacing:1.5px;font-weight:600;color:#2f6b4f">POLO NORTE · DEPARTAMENTO DE LISTAS</div>
-<h1 style="margin:0;font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;line-height:1.1;color:#b84f70">Comunicado Oficial</h1>
-<div style="width:60px;border-top:1px solid #e48aa5;margin-top:4px"></div>
+<div class="miolo papel">
+<div style="display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center">
+<div style="font-family:'Inter',sans-serif;font-size:9px;letter-spacing:2px;font-weight:600;color:#2f6b4f">POLO NORTE · DEPARTAMENTO DE LISTAS</div>
+<h1 style="margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:26px;line-height:1.1;letter-spacing:1px;color:#2f6b4f">COMUNICADO OFICIAL</h1>
 </div>
 <div style="display:flex;flex-direction:column;gap:6px;font-size:12.5px;line-height:1.42">
 <p>Prezada Chatona,</p>
-<p>Após análise, o Papai Noel informa que você ficou na <b style="color:#b84f70">lista dos malcriados de 2026</b> por excesso de implicância.</p>
+<p>Após análise, o Papai Noel informa que você ficou na <b style="color:#c8372d">lista dos malcriados de 2026</b> por excesso de implicância.</p>
 <p>Mas fique tranquila: um mosquitinho me contou que a gente ainda vai se ver de novo esse ano. Talvez o Papai Noel reconsidere seu caso depois do Natal.</p>
 </div>
-<div style="font-family:'DM Serif Display',serif;font-style:italic;font-size:22px;line-height:1.1;color:#2f6b4f">Feliz Natal.</div>
+<div style="font-family:'Pinyon Script',cursive;font-size:30px;line-height:1;color:#d9728f">Feliz Natal</div>
 <p style="font-style:italic;font-size:11.5px;line-height:1.35;color:#5c5357">P.S.: obrigado por deixar meu fim de ano bem mais divertido.</p>
 <div style="margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end">
 <div style="display:flex;flex-direction:column;gap:2px">
-<div style="font-family:'Caveat',cursive;font-weight:700;font-size:26px;line-height:1">Vitor</div>
+<div style="font-family:'Pinyon Script',cursive;font-size:30px;line-height:1">Vitor</div>
 <div style="width:150px;border-top:1px solid #23302a"></div>
-<div class="mono" style="font-size:10px;color:#5c5357">Ass.: seu pior inimigo</div>
+<div style="font-family:'Inter',sans-serif;font-size:9.5px;color:#5c5357">Ass.: seu pior inimigo</div>
 </div>
-<div class="selo mono">VISTO DO<br>MOSQUITINHO</div>
+<div class="selo">VISTO DO<br>MOSQUITINHO</div>
 </div>
 </div>
 
 <div class="capa">
-<button class="frente" id="frente" aria-label="Abrir cartão">
-<div class="moldura">
-<svg width="180" height="180" viewBox="0 0 240 240" aria-hidden="true">
-<path d="M184.8 93.1 Q185.1 112.3 201.2 122.9 Q200.9 103.7 184.8 93.1 Z M207.4 105.5 Q190.0 113.7 187.0 132.7 Q204.4 124.5 207.4 105.5 Z M196.0 114.8 Q190.8 133.3 203.3 148.0 Q208.4 129.5 196.0 114.8 Z M200.0 128.1 Q181.0 131.1 172.8 148.5 Q191.8 145.5 200.0 128.1 Z M186.8 133.2 Q176.6 149.5 184.4 167.1 Q194.6 150.8 186.8 133.2 Z M198.7 156.4 Q179.6 153.9 166.8 168.3 Q185.9 170.8 198.7 156.4 Z M173.7 147.2 Q159.4 160.0 161.9 179.1 Q176.2 166.3 173.7 147.2 Z M179.1 172.4 Q161.5 164.6 145.2 174.8 Q162.8 182.6 179.1 172.4 Z M164.7 169.9 Q147.3 178.1 144.3 197.1 Q161.7 188.9 164.7 169.9 Z M157.2 181.7 Q142.5 169.2 124.0 174.4 Q138.7 186.8 157.2 181.7 Z M144.7 175.0 Q125.7 178.0 117.5 195.4 Q136.5 192.4 144.7 175.0 Z M134.9 199.2 Q124.3 183.1 105.1 182.8 Q115.7 198.9 134.9 199.2 Z M125.5 174.3 Q106.5 171.8 93.7 186.2 Q112.8 188.7 125.5 174.3 Z M110.0 194.9 Q104.4 176.5 86.0 170.8 Q91.7 189.2 110.0 194.9 Z M102.5 182.3 Q84.9 174.5 68.6 184.7 Q86.2 192.5 102.5 182.3 Z M88.7 184.3 Q88.4 165.1 72.4 154.5 Q72.6 173.7 88.7 184.3 Z M85.5 170.6 Q70.8 158.2 52.3 163.3 Q67.0 175.7 85.5 170.6 Z M60.9 179.0 Q66.1 160.4 53.7 145.7 Q48.5 164.3 60.9 179.0 Z M73.5 155.6 Q62.9 139.6 43.7 139.3 Q54.3 155.4 73.5 155.6 Z M47.8 157.4 Q58.0 141.0 50.3 123.4 Q40.1 139.8 47.8 157.4 Z M52.4 143.4 Q46.7 125.0 28.3 119.4 Q34.0 137.7 52.4 143.4 Z M41.8 134.3 Q56.2 121.5 53.7 102.5 Q39.3 115.2 41.8 134.3 Z M50.2 122.9 Q49.9 103.7 33.8 93.1 Q34.1 112.3 50.2 122.9 Z M27.7 109.8 Q45.0 101.6 48.0 82.6 Q30.6 90.8 27.7 109.8 Z M53.6 104.0 Q58.8 85.5 46.3 70.8 Q41.2 89.3 53.6 104.0 Z M35.4 85.8 Q54.4 82.8 62.7 65.4 Q43.7 68.4 35.4 85.8 Z M49.0 80.1 Q59.2 63.8 51.4 46.2 Q41.2 62.5 49.0 80.1 Z M48.9 66.1 Q68.0 68.6 80.8 54.3 Q61.7 51.8 48.9 66.1 Z M63.0 65.0 Q77.4 52.2 74.9 33.1 Q60.5 45.9 63.0 65.0 Z M58.2 39.4 Q75.8 47.2 92.1 37.0 Q74.5 29.2 58.2 39.4 Z M79.5 55.2 Q96.9 47.0 99.9 28.0 Q82.5 36.2 79.5 55.2 Z M81.4 29.5 Q96.1 42.0 114.6 36.8 Q99.9 24.4 81.4 29.5 Z M94.6 36.0 Q113.6 33.0 121.8 15.7 Q102.8 18.6 94.6 36.0 Z M105.1 26.8 Q115.7 42.9 134.9 43.2 Q124.3 27.1 105.1 26.8 Z M115.2 36.7 Q134.2 39.2 147.0 24.8 Q128.0 22.4 115.2 36.7 Z M131.4 16.3 Q137.0 34.7 155.4 40.4 Q149.7 22.0 131.4 16.3 Z M133.4 42.8 Q151.0 50.6 167.3 40.4 Q149.7 32.6 133.4 42.8 Z M154.0 27.5 Q154.3 46.7 170.3 57.3 Q170.1 38.1 154.0 27.5 Z M157.7 41.7 Q172.4 54.1 191.0 48.9 Q176.3 36.5 157.7 41.7 Z M171.6 43.6 Q166.4 62.1 178.8 76.8 Q184.0 58.3 171.6 43.6 Z M170.7 57.7 Q181.3 73.7 200.5 74.0 Q189.9 57.9 170.7 57.7 Z M196.7 56.6 Q186.5 72.9 194.3 90.5 Q204.5 74.2 196.7 56.6 Z M178.0 75.4 Q183.7 93.8 202.1 99.5 Q196.4 81.1 178.0 75.4 Z M203.2 81.0 Q188.8 93.8 191.3 112.8 Q205.6 100.0 203.2 81.0 Z" fill="#1f4d38"/>
-<path d="M185.3 105.1 Q190.0 119.1 204.3 122.9 Q199.5 108.9 185.3 105.1 Z M209.3 122.9 Q194.6 121.7 185.5 133.4 Q200.3 134.5 209.3 122.9 Z M191.4 131.8 Q191.1 146.5 203.2 154.9 Q203.5 140.2 191.4 131.8 Z M194.7 149.7 Q181.3 143.6 168.8 151.4 Q182.2 157.6 194.7 149.7 Z M175.4 151.3 Q170.0 165.0 178.6 177.1 Q183.9 163.3 175.4 151.3 Z M181.7 180.9 Q171.2 170.5 156.8 173.7 Q167.3 184.0 181.7 180.9 Z M155.1 163.1 Q145.4 174.2 149.3 188.4 Q159.0 177.3 155.1 163.1 Z M151.8 192.8 Q145.4 179.5 130.8 177.5 Q137.1 190.8 151.8 192.8 Z M135.1 181.7 Q122.2 188.8 120.9 203.5 Q133.9 196.4 135.1 181.7 Z M121.2 193.6 Q119.8 178.9 106.8 172.0 Q108.2 186.7 121.2 193.6 Z M110.2 177.6 Q95.6 179.8 89.5 193.2 Q104.1 191.0 110.2 177.6 Z M87.8 197.9 Q91.4 183.6 81.5 172.7 Q77.8 187.0 87.8 197.9 Z M89.9 166.0 Q75.4 163.1 65.0 173.5 Q79.5 176.4 89.9 166.0 Z M62.5 177.9 Q70.8 165.7 65.2 152.1 Q56.9 164.2 62.5 177.9 Z M63.7 157.9 Q51.1 150.3 37.7 156.6 Q50.4 164.2 63.7 157.9 Z M46.5 151.9 Q58.5 143.3 58.0 128.5 Q46.0 137.1 46.5 151.9 Z M54.8 134.3 Q45.6 122.8 30.9 124.2 Q40.1 135.7 54.8 134.3 Z M26.0 125.0 Q40.2 121.1 44.8 107.0 Q30.5 111.0 26.0 125.0 Z M54.7 110.9 Q50.0 96.9 35.7 93.1 Q40.5 107.1 54.7 110.9 Z M30.7 93.1 Q45.4 94.3 54.5 82.6 Q39.7 81.5 30.7 93.1 Z M48.6 84.2 Q48.9 69.5 36.8 61.1 Q36.5 75.8 48.6 84.2 Z M45.3 66.3 Q58.7 72.4 71.2 64.6 Q57.8 58.4 45.3 66.3 Z M64.6 64.7 Q70.0 51.0 61.4 38.9 Q56.1 52.7 64.6 64.7 Z M58.3 35.1 Q68.8 45.5 83.2 42.3 Q72.7 32.0 58.3 35.1 Z M84.9 52.9 Q94.6 41.8 90.7 27.6 Q81.0 38.7 84.9 52.9 Z M88.2 23.2 Q94.6 36.5 109.2 38.5 Q102.9 25.2 88.2 23.2 Z M104.9 34.3 Q117.8 27.2 119.1 12.5 Q106.1 19.6 104.9 34.3 Z M118.8 22.4 Q120.2 37.1 133.2 44.0 Q131.8 29.3 118.8 22.4 Z M129.8 38.4 Q144.4 36.2 150.5 22.8 Q135.9 25.0 129.8 38.4 Z M152.2 18.1 Q148.6 32.4 158.5 43.3 Q162.2 29.0 152.2 18.1 Z M150.1 50.0 Q164.6 52.9 175.0 42.5 Q160.5 39.6 150.1 50.0 Z M177.5 38.1 Q169.2 50.3 174.8 63.9 Q183.1 51.8 177.5 38.1 Z M176.3 58.1 Q188.9 65.7 202.3 59.4 Q189.6 51.8 176.3 58.1 Z M193.5 64.1 Q181.5 72.7 182.0 87.5 Q194.0 78.9 193.5 64.1 Z M185.2 81.7 Q194.4 93.2 209.1 91.8 Q199.9 80.3 185.2 81.7 Z M214.0 91.0 Q199.8 94.9 195.2 109.0 Q209.5 105.0 214.0 91.0 Z" fill="#5f9a7a"/>
-<path d="M182.3 136.0 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 Z M154.2 184.6 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M97.9 178.2 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z M47.4 159.9 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 Z M43.1 104.3 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M51.0 49.4 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z M107.1 36.5 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0 Z M161.7 35.8 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0 Z M182.8 86.9 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 Z" fill="#f2a7bd"/>
-<path d="M120 196 C104 186 92 186 88 196 C92 206 104 206 120 196 Z M120 196 C136 186 148 186 152 196 C148 206 136 206 120 196 Z" fill="#f6c9d6" stroke="#e48aa5" stroke-width="1.5"/>
-<path d="M116 199 L104 226 L112 222 L114 230 L122 201 Z M124 199 L136 226 L128 222 L126 230 L118 201 Z" fill="#f6c9d6" stroke="#e48aa5" stroke-width="1.5"/>
-<circle cx="120" cy="196" r="6" fill="#e48aa5"/>
+<button class="frente papel" id="frente" aria-label="Abrir cartão">
+<div class="titulo"><div class="feliz">FELIZ</div><div class="natal">Natal</div></div>
+<svg class="ilus" viewBox="0 0 300 175" width="250" height="146" aria-hidden="true">
+<defs><filter id="carimbo" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="1" seed="3" result="r"/><feColorMatrix in="r" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.5" result="m"/><feComposite in="SourceGraphic" in2="m" operator="in"/></filter></defs>
+<g filter="url(#carimbo)">
+<ellipse cx="152" cy="160" rx="128" ry="6" fill="#1f4d38" opacity=".25"/>
+<path d="M92 50 L106 30 L112 38 L124 20 L132 32 L146 14 L154 30 L168 12 L176 30 L190 16 L196 32 L208 22 L212 38 L224 32 L222 46 L236 44 L230 54 Z" fill="#1f4d38"/>
+<path d="M100 50 L114 36 M130 48 L146 26 M160 48 L172 24 M188 48 L198 30 M212 50 L222 40" stroke="#2f6b4f" stroke-width="3" stroke-linecap="round"/>
+<path d="M230 50 L250 47" stroke="#6b4a2e" stroke-width="5" stroke-linecap="round"/>
+<path d="M112 54 L118 40 M200 54 L194 40" stroke="#b84f70" stroke-width="3"/>
+<path d="M18 128 C18 106 38 98 58 96 C74 66 110 48 152 48 C198 48 226 70 242 96 C264 98 284 108 286 124 L286 134 C286 138 282 140 278 140 L26 140 C20 140 18 136 18 130 Z" fill="#f2c230" stroke="#3a2f12" stroke-width="2.5"/>
+<path d="M36 128 C38 102 112 102 116 128 L116 140 L36 140 Z" fill="#e0ad1c" stroke="#3a2f12" stroke-width="2.5"/>
+<path d="M192 128 C194 102 268 102 272 128 L272 140 L192 140 Z" fill="#e0ad1c" stroke="#3a2f12" stroke-width="2.5"/>
+<path d="M82 94 C94 70 118 60 148 59 L148 94 Z" fill="#cfe3e6" stroke="#3a2f12" stroke-width="2.5"/>
+<path d="M156 59 C186 60 210 72 224 94 L156 94 Z" fill="#cfe3e6" stroke="#3a2f12" stroke-width="2.5"/>
+<path d="M152 58 L152 132 M116 100 L190 100" stroke="#3a2f12" stroke-width="2"/>
+<path d="M134 108 L146 108" stroke="#3a2f12" stroke-width="3" stroke-linecap="round"/>
+<circle cx="32" cy="112" r="7" fill="#fff6d8" stroke="#3a2f12" stroke-width="2"/>
+<path d="M12 136 L40 136 M262 136 L292 136" stroke="#9a9a9a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="76" cy="140" r="21" fill="#2a2a2a"/><circle cx="76" cy="140" r="10" fill="#f6efe0" stroke="#3a2f12" stroke-width="2"/>
+<circle cx="232" cy="140" r="21" fill="#2a2a2a"/><circle cx="232" cy="140" r="10" fill="#f6efe0" stroke="#3a2f12" stroke-width="2"/>
+</g>
 </svg>
-<div style="font-family:'DM Serif Display',serif;font-style:italic;font-size:42px;line-height:1;color:#fbe3ea">Feliz Natal</div>
-<div class="mono" style="font-size:10px;letter-spacing:4px;color:#f6c9d6">2026</div>
-</div>
+<div class="rodape-capa"><span>Correspondência oficial<br>do Polo Norte</span><span style="text-align:center">2026 → 2027</span><span style="text-align:right">Para a Chatona<br>com implicância</span></div>
 </button>
 <div class="verso">
-<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M12 2l-2 2M12 2l2 2M12 22l-2-2M12 22l2-2M3.3 7l.7 2.7M3.3 7l2.7-.7M20.7 17l-.7-2.7M20.7 17l-2.7.7M20.7 7l-2.7-.7M20.7 7l-.7 2.7M3.3 17l2.7.7M3.3 17l.7-2.7"/></svg>
-<div style="display:flex;flex-direction:column;gap:6px">
-<div style="font-family:'Caveat',cursive;font-weight:700;font-size:34px;line-height:1.05;color:#2f6b4f">Para a Chatona,</div>
-<div style="font-family:'Caveat',cursive;font-weight:500;font-size:22px;line-height:1.2;color:#5c5357">abrir só depois de admitir que eu sou legal.</div>
+<svg class="sticker" style="left:14px;top:16px;width:132px;transform:rotate(-8deg)" viewBox="0 0 220 120" aria-hidden="true">
+<g stroke="#ffffff" stroke-width="14" stroke-linejoin="round" fill="#ffffff">
+<path d="M14 92 L14 66 L20 58 L66 54 L80 26 L124 24 L130 54 L206 54 L208 92 Z"/><circle cx="54" cy="94" r="17"/><circle cx="168" cy="94" r="17"/></g>
+<path d="M14 92 L14 66 L20 58 L66 54 L80 26 L124 24 L130 54 L206 54 L208 92 Z" fill="#c8372d" stroke="#3a1a16" stroke-width="3" stroke-linejoin="round"/>
+<path d="M84 32 L120 31 L124 54 L72 54 Z" fill="#cfe3e6" stroke="#3a1a16" stroke-width="3" stroke-linejoin="round"/>
+<path d="M130 54 L130 90 M14 74 L206 74" stroke="#3a1a16" stroke-width="2.5"/>
+<path d="M10 80 L28 80 M196 80 L212 80" stroke="#d9d9d9" stroke-width="6" stroke-linecap="round"/>
+<circle cx="22" cy="66" r="5" fill="#fff6d8" stroke="#3a1a16" stroke-width="2"/>
+<circle cx="54" cy="94" r="15" fill="#2a2a2a"/><circle cx="54" cy="94" r="6" fill="#e8e8e8"/>
+<circle cx="168" cy="94" r="15" fill="#2a2a2a"/><circle cx="168" cy="94" r="6" fill="#e8e8e8"/>
+</svg>
+<svg class="sticker" style="right:16px;top:20px;width:92px;transform:rotate(9deg)" viewBox="0 0 150 100" aria-hidden="true">
+<rect x="4" y="4" width="142" height="92" rx="8" fill="#ffffff" stroke="#ffffff" stroke-width="8"/>
+<rect x="4" y="4" width="142" height="92" rx="6" fill="#ffffff" stroke="#e6e0d8" stroke-width="1.5"/>
+<g transform="translate(75 50) rotate(33.7)">
+<path d="M-22 0 A22 22 0 0 1 22 0 A11 11 0 0 1 0 0 A11 11 0 0 0 -22 0 Z" fill="#cd2e3a"/>
+<path d="M-22 0 A22 22 0 0 0 22 0 A11 11 0 0 0 0 0 A11 11 0 0 1 -22 0 Z" fill="#0047a0"/>
+</g>
+<g fill="#111">
+<g transform="translate(30 24) rotate(-56.3)"><rect x="-12" y="-9" width="24" height="4"/><rect x="-12" y="-2" width="24" height="4"/><rect x="-12" y="5" width="24" height="4"/></g>
+<g transform="translate(120 76) rotate(-56.3)"><rect x="-12" y="-9" width="10" height="4"/><rect x="2" y="-9" width="10" height="4"/><rect x="-12" y="-2" width="10" height="4"/><rect x="2" y="-2" width="10" height="4"/><rect x="-12" y="5" width="10" height="4"/><rect x="2" y="5" width="10" height="4"/></g>
+<g transform="translate(120 24) rotate(56.3)"><rect x="-12" y="-9" width="24" height="4"/><rect x="-12" y="-2" width="10" height="4"/><rect x="2" y="-2" width="10" height="4"/><rect x="-12" y="5" width="24" height="4"/></g>
+<g transform="translate(30 76) rotate(56.3)"><rect x="-12" y="-9" width="10" height="4"/><rect x="2" y="-9" width="10" height="4"/><rect x="-12" y="-2" width="24" height="4"/><rect x="-12" y="5" width="10" height="4"/><rect x="2" y="5" width="10" height="4"/></g>
+</g>
+</svg>
+<div class="caixa papel">
+<div style="font-family:'Inter',sans-serif;font-size:9px;letter-spacing:2px;color:#2f6b4f;text-align:center">25.12.2026</div>
+<div style="font-family:'Pinyon Script',cursive;font-size:40px;line-height:1.05;color:#2f6b4f;text-align:center">Para a Chatona,</div>
+<div style="font-family:'Lora',serif;font-style:italic;font-size:13px;line-height:1.4;color:#5c5357;text-align:center">abrir só depois de admitir que eu sou legal.</div>
 </div>
-<div class="mono" style="font-size:10px;letter-spacing:2px;color:#8a6a76">POLO NORTE · 25.12.2026</div>
+<div class="sticker bolivia" aria-hidden="true">
+<div style="display:flex;align-items:center;gap:6px;font-family:'Anton',sans-serif;font-size:22px;line-height:1;color:#23302a">I
+<svg width="22" height="20" viewBox="0 0 24 22"><path d="M12 21 C5 15 1 11 1 6.5 C1 3.4 3.4 1 6.3 1 C8.6 1 10.6 2.3 12 4.3 C13.4 2.3 15.4 1 17.7 1 C20.6 1 23 3.4 23 6.5 C23 11 19 15 12 21 Z" fill="#c8372d"/></svg>
+BOLIVIA</div>
+<div style="display:flex;height:5px;border-radius:2px;overflow:hidden;margin-top:6px"><i style="flex:1;background:#d52b1e"></i><i style="flex:1;background:#f9e300"></i><i style="flex:1;background:#007934"></i></div>
+</div>
 </div>
 </div>
 
 </div>
 </div>
 <div class="rodape">
-<div class="dica mono">TOQUE NO CARTÃO PARA ABRIR</div>
-<button class="fechar mono" id="fechar">FECHAR CARTÃO</button>
+<div class="dica">TOQUE NO CARTÃO PARA ABRIR</div>
+<button class="fechar" id="fechar">FECHAR CARTÃO</button>
 </div>
 </main>
 <script>
